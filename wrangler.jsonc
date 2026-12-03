@@ -1,0 +1,19 @@
+{
+  "name": "panrita-studio",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-03",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    "run_worker_first": [
+      "/api/*"
+    ]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "panritastd",
+      "database_id": "223314f8-c1b7-48c2-98b7-725b36448c3a"
+    }
+  ]
+}
